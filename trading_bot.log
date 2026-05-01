@@ -1,0 +1,3 @@
+2026-05-01 06:36:48 | ERROR    | trading_bot.cli | Input validation failed: Price is required for LIMIT orders.
+2026-05-01 12:37:24 | INFO     | trading_bot.cli | Order request | symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=None stopPrice=None
+2026-05-01 12:37:24 | ERROR    | trading_bot.cli | API key/secret not provided. Use --api-key / --api-secret or set BINANCE_API_KEY / BINANCE_API_SECRET environment variables.
